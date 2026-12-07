@@ -33,6 +33,16 @@ Then run `blackboard_cli login` to get started. Session data is stored locally i
 
 > On Windows, if `npm link` fails, run PowerShell as Administrator, or call the CLI directly with `node index.js <command>`.
 
+## Update
+
+`npm link` points `blackboard_cli` straight at this folder, so updating just means pulling the latest code:
+
+```bash
+npm run update
+```
+
+(equivalent to `git pull && npm install`)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
