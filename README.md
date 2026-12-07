@@ -15,14 +15,23 @@ A command-line tool for Kozminski University's Blackboard, built on Playwright f
 | `announcements` | Show your activity stream / announcements |
 | `inspect <path>` | Debug helper: dump a logged-in page's HTML + screenshot |
 
+## Requirements
+
+- [Node.js](https://nodejs.org/) 18 or later (includes npm)
+
 ## Install
 
 ```bash
+git clone https://github.com/P4U1-Z/blackboard_cli.git
+cd blackboard_cli
 npm install
+npx playwright install chromium
 npm link
 ```
 
 Then run `blackboard_cli login` to get started. Session data is stored locally in `~/.bbcli` and never committed.
+
+> On Windows, if `npm link` fails, run PowerShell as Administrator, or call the CLI directly with `node index.js <command>`.
 
 ## License
 
